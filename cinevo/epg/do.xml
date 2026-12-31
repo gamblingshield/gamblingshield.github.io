@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261230">
+<channel id="Antena7.do"><display-name>Canal 7 de Antena Latina (República Dominicana)</display-name><icon src="https://i.imgur.com/zKWFgeQ.png"/></channel>
+<channel id="CDN.do"><display-name>Canal 37 de República Dominicana (CDN)</display-name><icon src="https://i.imgur.com/eQyjIgf.png"/></channel>
+<channel id="CDNDeportes.do"><display-name>Canal CDN Deportes</display-name><icon src="https://i.imgur.com/yU5LqTL.png"/></channel>
+<channel id="ColorVision.do"><display-name>Canal 9 de Color Visión (República Dominicana)</display-name><icon src="https://i.imgur.com/rkgWToA.jpg"/></channel>
+<channel id="Digital15.do"><display-name>Canal 15 (Digital Quince Telemicro) (República Dominicana)</display-name><icon src="https://i.imgur.com/v3mkmZa.png"/></channel>
+<channel id="LaVozdeMaria.do"><display-name>LA VOZ DE MARIA</display-name><icon src="https://i.imgur.com/Zv8CxZX.png"/></channel>
+<channel id="Telemicro.do"><display-name>Canal 5 de República Dominicana (Telemicro)</display-name><icon src="https://i.imgur.com/WhgySAk.png"/></channel>
+<channel id="Telesistema11.do"><display-name>Canal Telesistema 11 (República Dominicana)</display-name><icon src="https://i.imgur.com/ZzeZKCu.png"/></channel>
+<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="Antena7.do"><title lang="es">Ghost Whisperer</title><desc lang="es">Desde que era niña, Melinda Gordon puede comunicarse con los muertos, con este regalo ella debe ayudarlos a encontrar la manera de llevarlos a la luz.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/ghost_whisperer.jpg</image></programme>
+<programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="Antena7.do"><title lang="es">NCIS</title><desc lang="es">Un equipo de agentes especiales encargados en buscar los crímenes con lazos de la Armada o de la Infantería de Marina que opera fuera del cargo militar.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/ncis.jpg</image></programme>
+<programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="Antena7.do"><title lang="es">Infiltrados</title></programme>
+<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="Antena7.do"><title lang="es">AN7 - 2da. emisión</title></programme>
+<programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="Antena7.do"><title lang="es">AN 7 Amanecer</title></programme>
+<programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="Antena7.do"><title lang="es">AN7 Actualidad</title></programme>
+<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="Antena7.do"><title lang="es">AN7 Revista</title></programme>
+<programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="Antena7.do"><title lang="es">Beyblade Burst</title></programme>
+<programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="Antena7.do"><title lang="es">The Road Runner</title></programme>
+<programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="Antena7.do"><title lang="es">Bugs Bunny</title></programme>
+<programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="Antena7.do"><title lang="es">Tom and Jerry Show</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="Antena7.do"><title lang="es">Perdoname</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="Antena7.do"><title lang="es">Elif</title></programme>
+<programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="Antena7.do"><title lang="es">AN7 Meridiano</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Antena7.do"><title lang="es">La promesa</title></programme>
+<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="Antena7.do"><title lang="es">La promesa</title></programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="Antena7.do"><title lang="es">Hudson &amp; Rex</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="Antena7.do"><title lang="es">Cuando los ángeles caen</title></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="Antena7.do"><title lang="es">Corazón abandonado</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="Antena7.do"><title lang="es">Corazón abandonado</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="Antena7.do"><title lang="es">Fruto prohíbido</title></programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="Antena7.do"><title lang="es">AN7 - 2da. emisión</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="Antena7.do"><title lang="es">The Chosen</title></programme>
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="Antena7.do"><title lang="es">Fear the Walking Dead</title><desc lang="es">En los Ángeles California, dos familias deben afrontar el comienzo del apocalipsis zombi donde buscan la manera de sobrevivir al caos de la ciudad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/fear_the_walking_dead.jpg</image></programme>
+<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="Antena7.do"><title lang="es">Criminal Minds</title><desc lang="es">Un equipo de élite del FBI encargado de analizar las mentes criminales más retorcidas del país y prever sus próximos pasos antes de que vuelvan atacar.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/criminal_minds.jpg</image></programme>
+<programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="Antena7.do"><title lang="es">Into the Badlands</title></programme>
+<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="CDN.do"><title lang="es">Enfoque Final</title></programme>
+<programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="CDN.do"><title lang="es">Tu opinas Resumen final</title></programme>
+<programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="CDN.do"><title lang="es">Más que noticias</title></programme>
+<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="CDN.do"><title lang="es">Enfoque Final</title></programme>
+<programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="CDN.do"><title lang="es">Noticias 6 AM</title></programme>
+<programme start="20261230100000 +0000" stop="20261230120000 +0000" channel="CDN.do"><title lang="es">Despierta con CDN</title></programme>
+<programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="CDN.do"><title lang="es">Conversando con Ana Simó</title></programme>
+<programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="CDN.do"><title lang="es">En forma</title></programme>
+<programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="CDN.do"><title lang="es">Bienestar al día</title></programme>
+<programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="CDN.do"><title lang="es">Visión futuro</title></programme>
+<programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="CDN.do"><title lang="es">¿Cómo te afecta?</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="CDN.do"><title lang="es">Noticias ahora</title></programme>
+<programme start="20261230160000 +0000" stop="20261230173000 +0000" channel="CDN.do"><title lang="es">Jose Gutierrez en CDN</title></programme>
+<programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="CDN.do"><title lang="es">Ahora más</title></programme>
+<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="CDN.do"><title lang="es">Tú Opinas en CDN</title></programme>
+<programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="CDN.do"><title lang="es">Famosos Inside</title></programme>
+<programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="CDN.do"><title lang="es">Agenda Noticiosa</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="CDN.do"><title lang="es">Finjus</title></programme>
+<programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="CDN.do"><title lang="es">Deportivas CDN</title></programme>
+<programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="CDN.do"><title lang="es">Noticiario DW</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="CDN.do"><title lang="es">Red de noticias</title></programme>
+<programme start="20261230230000 +0000" stop="20261230235500 +0000" channel="CDN.do"><title lang="es">Introspectiva 2026 - Resumen de fin de año</title></programme>
+<programme start="20261230235500 +0000" stop="20261231000000 +0000" channel="CDN.do"><title lang="es">Loto de Leidsa</title></programme>
+<programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="CDN.do"><title lang="es">Introspectiva 2026 - Resumen de fin de año</title></programme>
+<programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="CDN.do"><title lang="es">Enfoque Final</title></programme>
+<programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="CDN.do"><title lang="es">55 Minutos</title></programme>
+<programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="CDN.do"><title lang="es">Tu opinas Resumen final</title></programme>
+<programme start="20261231033000 +0000" stop="20261231043000 +0000" channel="CDN.do"><title lang="es">Enfoque Final</title></programme>
+<programme start="20261231043000 +0000" stop="20261231053000 +0000" channel="CDN.do"><title lang="es">Tu opinas Resumen final</title></programme>
+<programme start="20261230030000 +0000" stop="20261230070000 +0000" channel="CDNDeportes.do"><title lang="es">CDN Sportmax</title></programme>
+<programme start="20261230070000 +0000" stop="20261230110000 +0000" channel="CDNDeportes.do"><title lang="es">CDN Sportmax</title></programme>
+<programme start="20261230110000 +0000" stop="20261230150000 +0000" channel="CDNDeportes.do"><title lang="es">CDN Sportmax</title></programme>
+<programme start="20261230150000 +0000" stop="20261230190000 +0000" channel="CDNDeportes.do"><title lang="es">CDN Sportmax</title></programme>
+<programme start="20261230190000 +0000" stop="20261230230000 +0000" channel="CDNDeportes.do"><title lang="es">CDN Sportmax</title></programme>
+<programme start="20261230230000 +0000" stop="20261231030000 +0000" channel="CDNDeportes.do"><title lang="es">CDN Sportmax</title></programme>
+<programme start="20261231030000 +0000" stop="20261231070000 +0000" channel="CDNDeportes.do"><title lang="es">CDN Sportmax</title></programme>
+<programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="ColorVision.do"><title lang="es">Con Jatnna</title></programme>
+<programme start="20261230053000 +0000" stop="20261230063000 +0000" channel="ColorVision.do"><title lang="es">Noticias Sin</title></programme>
+<programme start="20261230063000 +0000" stop="20261230080000 +0000" channel="ColorVision.do"><title lang="es">El show del mediodía</title></programme>
+<programme start="20261230080000 +0000" stop="20261230110000 +0000" channel="ColorVision.do"><title lang="es">Hoy Mismo</title></programme>
+<programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="ColorVision.do"><title lang="es">El Despertador</title></programme>
+<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="ColorVision.do"><title lang="es">Flor salvaje</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="ColorVision.do"><title lang="es">Lágrimas de justicia</title></programme>
+<programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="ColorVision.do"><title lang="es">El show del mediodía</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="ColorVision.do"><title lang="es">Noticias SIN - 1ra emisión</title></programme>
+<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="ColorVision.do"><title lang="es">Golden boy</title></programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="ColorVision.do"><title lang="es">Lilet Matias Abogada</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="ColorVision.do"><title lang="es">Yo soy Betty, la fea</title></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="ColorVision.do"><title lang="es">Una luz de esperanza</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="ColorVision.do"><title lang="es">Noticias y mucho más</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ColorVision.do"><title lang="es">Bemberé</title></programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="ColorVision.do"><title lang="es">Dominicanos a simple vista</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="ColorVision.do"><title lang="es">Noticias SIN - Edición estelar</title></programme>
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="ColorVision.do"><title lang="es">Juegos del destino</title></programme>
+<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="ColorVision.do"><title lang="es">Oye país</title></programme>
+<programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="ColorVision.do"><title lang="es">Problemas y soluciones</title></programme>
+<programme start="20261231043000 +0000" stop="20261231053000 +0000" channel="ColorVision.do"><title lang="es">Es temprano todavía</title></programme>
+<programme start="20261230030000 +0000" stop="20261230080000 +0000" channel="Digital15.do"><title lang="es">Bloque de repeticiones</title></programme>
+<programme start="20261230080000 +0000" stop="20261230110000 +0000" channel="Digital15.do"><title lang="es">La opción de la mañana</title></programme>
+<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="Digital15.do"><title lang="es">La revista del 15</title></programme>
+<programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="Digital15.do"><title lang="es">La belleza es mia</title></programme>
+<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="Digital15.do"><title lang="es">Ponte fit</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="Digital15.do"><title lang="es">Chispita</title></programme>
+<programme start="20261230150000 +0000" stop="20261230180000 +0000" channel="Digital15.do"><title lang="es">Extremo a extremo</title></programme>
+<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="Digital15.do"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="Digital15.do"><title lang="es">Rebelde</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="Digital15.do"><title lang="es">El premio mayor</title></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="Digital15.do"><title lang="es">Portada digital</title></programme>
+<programme start="20261230220000 +0000" stop="20261231010000 +0000" channel="Digital15.do"><title lang="es">Juegos de pelota invernal</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="Digital15.do"><title lang="es">Echando el pulso</title></programme>
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="Digital15.do"><title lang="es">Noticiero Digital 15</title></programme>
+<programme start="20261231030000 +0000" stop="20261231080000 +0000" channel="Digital15.do"><title lang="es">Bloque de repeticiones</title></programme>
+<programme start="20261230040000 +0000" stop="20261230160000 +0000" channel="LaVozdeMaria.do"><title lang="es">La voz de María</title><desc lang="es">Disfruta de la mejor programación de La voz de María, un canal 100% de contenido católico.</desc><category lang="es">Religioso</category><image>https://www.reportv.com.ar/buscador/img/Programas/54314600.jpg</image></programme>
+<programme start="20261230160000 +0000" stop="20261231040000 +0000" channel="LaVozdeMaria.do"><title lang="es">La voz de María</title><desc lang="es">Disfruta de la mejor programación de La voz de María, un canal 100% de contenido católico.</desc><category lang="es">Religioso</category><image>https://www.reportv.com.ar/buscador/img/Programas/54314600.jpg</image></programme>
+<programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="Telemicro.do"><title lang="es">De Extremo a Extremo</title></programme>
+<programme start="20261230053000 +0000" stop="20261230080000 +0000" channel="Telemicro.do"><title lang="es">Telemicro</title></programme>
+<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="Telemicro.do"><title lang="es">La opción de la mañana</title></programme>
+<programme start="20261230090000 +0000" stop="20261230110000 +0000" channel="Telemicro.do"><title lang="es">Matinal</title></programme>
+<programme start="20261230110000 +0000" stop="20261230140000 +0000" channel="Telemicro.do"><title lang="es">Despierta América</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="Telemicro.do"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="Telemicro.do"><title lang="es">Papás por Conveniencia</title></programme>
+<programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="Telemicro.do"><title lang="es">Alborada</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Telemicro.do"><title lang="es">Noticias Telemicro</title></programme>
+<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="Telemicro.do"><title lang="es">Tú y yo</title></programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="Telemicro.do"><title lang="es">A.Mar donde el amor teje</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="Telemicro.do"><title lang="es">El Gordo y la Flaca</title></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="Telemicro.do"><title lang="es">Primer impacto</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="Telemicro.do"><title lang="es">Monteverde</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="Telemicro.do"><title lang="es">Juegos de Amor y Poder</title></programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="Telemicro.do"><title lang="es">Amor y esperanza</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="Telemicro.do"><title lang="es">Noticias Telemicro</title></programme>
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="Telemicro.do"><title lang="es">Noticiero Univisión</title></programme>
+<programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="Telemicro.do"><title lang="es">Noticiero Univisión</title></programme>
+<programme start="20261231033000 +0000" stop="20261231043000 +0000" channel="Telemicro.do"><title lang="es">Primer impacto</title></programme>
+<programme start="20261231043000 +0000" stop="20261231053000 +0000" channel="Telemicro.do"><title lang="es">De Extremo a Extremo</title></programme>
+<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="Telesistema11.do"><title lang="es">Almas Heridas</title></programme>
+<programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="Telesistema11.do"><title lang="es">Piezas rotas</title></programme>
+<programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="Telesistema11.do"><title lang="es">La venganza de Analia</title></programme>
+<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="Telesistema11.do"><title lang="es">Telenoticias - Emisión estelar</title></programme>
+<programme start="20261230090000 +0000" stop="20261230110000 +0000" channel="Telesistema11.do"><title lang="es">El dia</title></programme>
+<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="Telesistema11.do"><title lang="es">Telematutino 11</title></programme>
+<programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="Telesistema11.do"><title lang="es">Con el consumidor</title></programme>
+<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="Telesistema11.do"><title lang="es">CNN América</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="Telesistema11.do"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="Telesistema11.do"><title lang="es">Acorralada</title></programme>
+<programme start="20261230160000 +0000" stop="20261230163500 +0000" channel="Telesistema11.do"><title lang="es">Telenoticias - Emisión vespertina</title></programme>
+<programme start="20261230163500 +0000" stop="20261230170000 +0000" channel="Telesistema11.do"><title lang="es">Arte y medio</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Telesistema11.do"><title lang="es">Hermanos</title></programme>
+<programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="Telesistema11.do"><title lang="es">Jonas</title></programme>
+<programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="Telesistema11.do"><title lang="es">Jessie</title></programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="Telesistema11.do"><title lang="es">Victoria</title></programme>
+<programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="Telesistema11.do"><title lang="es">Telenoticias - Emisión vespertina</title></programme>
+<programme start="20261230203000 +0000" stop="20261230210500 +0000" channel="Telesistema11.do"><title lang="es">Arte y medio</title></programme>
+<programme start="20261230210500 +0000" stop="20261230220000 +0000" channel="Telesistema11.do"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230500 +0000" channel="Telesistema11.do"><title lang="es">Amar una vez más</title></programme>
+<programme start="20261230230500 +0000" stop="20261231000500 +0000" channel="Telesistema11.do"><title lang="es">Amar una vez más</title></programme>
+<programme start="20261231000500 +0000" stop="20261231010000 +0000" channel="Telesistema11.do"><title lang="es">Tres hermanas</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="Telesistema11.do"><title lang="es">Telenoticias - Emisión estelar</title></programme>
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="Telesistema11.do"><title lang="es">El sabor de la Navidad</title></programme>
+<programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="Telesistema11.do"><title lang="es">Telenoticias - Hora cero</title></programme>
+<programme start="20261231033000 +0000" stop="20261231043000 +0000" channel="Telesistema11.do"><title lang="es">Acorralada</title></programme>
+<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="Telesistema11.do"><title lang="es">Amar una vez más</title></programme>
+</tv>

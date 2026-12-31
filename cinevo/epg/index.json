@@ -1,0 +1,691 @@
+{
+  "updatedAt": "2026-12-30T11:37:42.720346+00:00",
+  "countriesCount": 114,
+  "freshCopied": 79,
+  "guides": [
+    {
+      "country": "ae",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ae.xml",
+      "programmes": 553,
+      "size_kb": 361
+    },
+    {
+      "country": "al",
+      "url": "https://gamblingshield.github.io/cinevo/epg/al.xml",
+      "programmes": 25,
+      "size_kb": 8
+    },
+    {
+      "country": "am",
+      "url": "https://gamblingshield.github.io/cinevo/epg/am.xml",
+      "programmes": 55,
+      "size_kb": 48
+    },
+    {
+      "country": "ar",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ar.xml",
+      "programmes": 574,
+      "size_kb": 249
+    },
+    {
+      "country": "at",
+      "url": "https://gamblingshield.github.io/cinevo/epg/at.xml",
+      "programmes": 93,
+      "size_kb": 52
+    },
+    {
+      "country": "au",
+      "url": "https://gamblingshield.github.io/cinevo/epg/au.xml",
+      "programmes": 462,
+      "size_kb": 273
+    },
+    {
+      "country": "az",
+      "url": "https://gamblingshield.github.io/cinevo/epg/az.xml",
+      "programmes": 26,
+      "size_kb": 13
+    },
+    {
+      "country": "ba",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ba.xml",
+      "programmes": 97,
+      "size_kb": 37
+    },
+    {
+      "country": "be",
+      "url": "https://gamblingshield.github.io/cinevo/epg/be.xml",
+      "programmes": 26,
+      "size_kb": 17
+    },
+    {
+      "country": "bg",
+      "url": "https://gamblingshield.github.io/cinevo/epg/bg.xml",
+      "programmes": 1933,
+      "size_kb": 355
+    },
+    {
+      "country": "bh",
+      "url": "https://gamblingshield.github.io/cinevo/epg/bh.xml",
+      "programmes": 45,
+      "size_kb": 20
+    },
+    {
+      "country": "bj",
+      "url": "https://gamblingshield.github.io/cinevo/epg/bj.xml",
+      "programmes": 7,
+      "size_kb": 2
+    },
+    {
+      "country": "bo",
+      "url": "https://gamblingshield.github.io/cinevo/epg/bo.xml",
+      "programmes": 31,
+      "size_kb": 14
+    },
+    {
+      "country": "br",
+      "url": "https://gamblingshield.github.io/cinevo/epg/br.xml",
+      "programmes": 3399,
+      "size_kb": 1975
+    },
+    {
+      "country": "by",
+      "url": "https://gamblingshield.github.io/cinevo/epg/by.xml",
+      "programmes": 146,
+      "size_kb": 45
+    },
+    {
+      "country": "ca",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ca.xml",
+      "programmes": 1197,
+      "size_kb": 725
+    },
+    {
+      "country": "cg",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cg.xml",
+      "programmes": 24,
+      "size_kb": 8
+    },
+    {
+      "country": "ch",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ch.xml",
+      "programmes": 644,
+      "size_kb": 350
+    },
+    {
+      "country": "ci",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ci.xml",
+      "programmes": 7,
+      "size_kb": 2
+    },
+    {
+      "country": "cl",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cl.xml",
+      "programmes": 370,
+      "size_kb": 153
+    },
+    {
+      "country": "cm",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cm.xml",
+      "programmes": 26,
+      "size_kb": 8
+    },
+    {
+      "country": "cn",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cn.xml",
+      "programmes": 1279,
+      "size_kb": 205
+    },
+    {
+      "country": "co",
+      "url": "https://gamblingshield.github.io/cinevo/epg/co.xml",
+      "programmes": 728,
+      "size_kb": 255
+    },
+    {
+      "country": "cr",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cr.xml",
+      "programmes": 206,
+      "size_kb": 49
+    },
+    {
+      "country": "cu",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cu.xml",
+      "programmes": 43,
+      "size_kb": 17
+    },
+    {
+      "country": "cy",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cy.xml",
+      "programmes": 12,
+      "size_kb": 4
+    },
+    {
+      "country": "cz",
+      "url": "https://gamblingshield.github.io/cinevo/epg/cz.xml",
+      "programmes": 226,
+      "size_kb": 110
+    },
+    {
+      "country": "de",
+      "url": "https://gamblingshield.github.io/cinevo/epg/de.xml",
+      "programmes": 4183,
+      "size_kb": 3016
+    },
+    {
+      "country": "dk",
+      "url": "https://gamblingshield.github.io/cinevo/epg/dk.xml",
+      "programmes": 240,
+      "size_kb": 178
+    },
+    {
+      "country": "do",
+      "url": "https://gamblingshield.github.io/cinevo/epg/do.xml",
+      "programmes": 148,
+      "size_kb": 23
+    },
+    {
+      "country": "ec",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ec.xml",
+      "programmes": 141,
+      "size_kb": 22
+    },
+    {
+      "country": "ee",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ee.xml",
+      "programmes": 200,
+      "size_kb": 66
+    },
+    {
+      "country": "eg",
+      "url": "https://gamblingshield.github.io/cinevo/epg/eg.xml",
+      "programmes": 153,
+      "size_kb": 76
+    },
+    {
+      "country": "es",
+      "url": "https://gamblingshield.github.io/cinevo/epg/es.xml",
+      "programmes": 1442,
+      "size_kb": 830
+    },
+    {
+      "country": "fi",
+      "url": "https://gamblingshield.github.io/cinevo/epg/fi.xml",
+      "programmes": 476,
+      "size_kb": 182
+    },
+    {
+      "country": "fr",
+      "url": "https://gamblingshield.github.io/cinevo/epg/fr.xml",
+      "programmes": 2923,
+      "size_kb": 2413
+    },
+    {
+      "country": "gb",
+      "url": "https://gamblingshield.github.io/cinevo/epg/gb.xml",
+      "programmes": 3621,
+      "size_kb": 1791
+    },
+    {
+      "country": "gp",
+      "url": "https://gamblingshield.github.io/cinevo/epg/gp.xml",
+      "programmes": 18,
+      "size_kb": 13
+    },
+    {
+      "country": "gr",
+      "url": "https://gamblingshield.github.io/cinevo/epg/gr.xml",
+      "programmes": 7,
+      "size_kb": 3
+    },
+    {
+      "country": "gt",
+      "url": "https://gamblingshield.github.io/cinevo/epg/gt.xml",
+      "programmes": 44,
+      "size_kb": 7
+    },
+    {
+      "country": "gy",
+      "url": "https://gamblingshield.github.io/cinevo/epg/gy.xml",
+      "programmes": 17,
+      "size_kb": 2
+    },
+    {
+      "country": "hk",
+      "url": "https://gamblingshield.github.io/cinevo/epg/hk.xml",
+      "programmes": 468,
+      "size_kb": 166
+    },
+    {
+      "country": "hn",
+      "url": "https://gamblingshield.github.io/cinevo/epg/hn.xml",
+      "programmes": 152,
+      "size_kb": 51
+    },
+    {
+      "country": "hr",
+      "url": "https://gamblingshield.github.io/cinevo/epg/hr.xml",
+      "programmes": 95,
+      "size_kb": 30
+    },
+    {
+      "country": "hu",
+      "url": "https://gamblingshield.github.io/cinevo/epg/hu.xml",
+      "programmes": 35,
+      "size_kb": 30
+    },
+    {
+      "country": "id",
+      "url": "https://gamblingshield.github.io/cinevo/epg/id.xml",
+      "programmes": 607,
+      "size_kb": 229
+    },
+    {
+      "country": "ie",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ie.xml",
+      "programmes": 264,
+      "size_kb": 146
+    },
+    {
+      "country": "il",
+      "url": "https://gamblingshield.github.io/cinevo/epg/il.xml",
+      "programmes": 89,
+      "size_kb": 39
+    },
+    {
+      "country": "in",
+      "url": "https://gamblingshield.github.io/cinevo/epg/in.xml",
+      "programmes": 2404,
+      "size_kb": 801
+    },
+    {
+      "country": "iq",
+      "url": "https://gamblingshield.github.io/cinevo/epg/iq.xml",
+      "programmes": 44,
+      "size_kb": 23
+    },
+    {
+      "country": "ir",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ir.xml",
+      "programmes": 56,
+      "size_kb": 23
+    },
+    {
+      "country": "is",
+      "url": "https://gamblingshield.github.io/cinevo/epg/is.xml",
+      "programmes": 1,
+      "size_kb": 0
+    },
+    {
+      "country": "it",
+      "url": "https://gamblingshield.github.io/cinevo/epg/it.xml",
+      "programmes": 2953,
+      "size_kb": 1528
+    },
+    {
+      "country": "jo",
+      "url": "https://gamblingshield.github.io/cinevo/epg/jo.xml",
+      "programmes": 7,
+      "size_kb": 3
+    },
+    {
+      "country": "jp",
+      "url": "https://gamblingshield.github.io/cinevo/epg/jp.xml",
+      "programmes": 342,
+      "size_kb": 129
+    },
+    {
+      "country": "kg",
+      "url": "https://gamblingshield.github.io/cinevo/epg/kg.xml",
+      "programmes": 25,
+      "size_kb": 19
+    },
+    {
+      "country": "kr",
+      "url": "https://gamblingshield.github.io/cinevo/epg/kr.xml",
+      "programmes": 90,
+      "size_kb": 68
+    },
+    {
+      "country": "kz",
+      "url": "https://gamblingshield.github.io/cinevo/epg/kz.xml",
+      "programmes": 40,
+      "size_kb": 9
+    },
+    {
+      "country": "lb",
+      "url": "https://gamblingshield.github.io/cinevo/epg/lb.xml",
+      "programmes": 33,
+      "size_kb": 13
+    },
+    {
+      "country": "lk",
+      "url": "https://gamblingshield.github.io/cinevo/epg/lk.xml",
+      "programmes": 27,
+      "size_kb": 6
+    },
+    {
+      "country": "lt",
+      "url": "https://gamblingshield.github.io/cinevo/epg/lt.xml",
+      "programmes": 168,
+      "size_kb": 68
+    },
+    {
+      "country": "lu",
+      "url": "https://gamblingshield.github.io/cinevo/epg/lu.xml",
+      "programmes": 33,
+      "size_kb": 13
+    },
+    {
+      "country": "lv",
+      "url": "https://gamblingshield.github.io/cinevo/epg/lv.xml",
+      "programmes": 268,
+      "size_kb": 126
+    },
+    {
+      "country": "ma",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ma.xml",
+      "programmes": 7,
+      "size_kb": 3
+    },
+    {
+      "country": "mc",
+      "url": "https://gamblingshield.github.io/cinevo/epg/mc.xml",
+      "programmes": 43,
+      "size_kb": 24
+    },
+    {
+      "country": "md",
+      "url": "https://gamblingshield.github.io/cinevo/epg/md.xml",
+      "programmes": 176,
+      "size_kb": 74
+    },
+    {
+      "country": "mk",
+      "url": "https://gamblingshield.github.io/cinevo/epg/mk.xml",
+      "programmes": 85,
+      "size_kb": 27
+    },
+    {
+      "country": "ml",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ml.xml",
+      "programmes": 33,
+      "size_kb": 11
+    },
+    {
+      "country": "mo",
+      "url": "https://gamblingshield.github.io/cinevo/epg/mo.xml",
+      "programmes": 45,
+      "size_kb": 26
+    },
+    {
+      "country": "mq",
+      "url": "https://gamblingshield.github.io/cinevo/epg/mq.xml",
+      "programmes": 49,
+      "size_kb": 22
+    },
+    {
+      "country": "mt",
+      "url": "https://gamblingshield.github.io/cinevo/epg/mt.xml",
+      "programmes": 129,
+      "size_kb": 50
+    },
+    {
+      "country": "mx",
+      "url": "https://gamblingshield.github.io/cinevo/epg/mx.xml",
+      "programmes": 777,
+      "size_kb": 178
+    },
+    {
+      "country": "my",
+      "url": "https://gamblingshield.github.io/cinevo/epg/my.xml",
+      "programmes": 158,
+      "size_kb": 48
+    },
+    {
+      "country": "mz",
+      "url": "https://gamblingshield.github.io/cinevo/epg/mz.xml",
+      "programmes": 29,
+      "size_kb": 10
+    },
+    {
+      "country": "nc",
+      "url": "https://gamblingshield.github.io/cinevo/epg/nc.xml",
+      "programmes": 57,
+      "size_kb": 30
+    },
+    {
+      "country": "ng",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ng.xml",
+      "programmes": 70,
+      "size_kb": 34
+    },
+    {
+      "country": "ni",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ni.xml",
+      "programmes": 19,
+      "size_kb": 3
+    },
+    {
+      "country": "nl",
+      "url": "https://gamblingshield.github.io/cinevo/epg/nl.xml",
+      "programmes": 2369,
+      "size_kb": 917
+    },
+    {
+      "country": "no",
+      "url": "https://gamblingshield.github.io/cinevo/epg/no.xml",
+      "programmes": 276,
+      "size_kb": 202
+    },
+    {
+      "country": "nz",
+      "url": "https://gamblingshield.github.io/cinevo/epg/nz.xml",
+      "programmes": 131,
+      "size_kb": 54
+    },
+    {
+      "country": "om",
+      "url": "https://gamblingshield.github.io/cinevo/epg/om.xml",
+      "programmes": 6,
+      "size_kb": 2
+    },
+    {
+      "country": "pa",
+      "url": "https://gamblingshield.github.io/cinevo/epg/pa.xml",
+      "programmes": 7,
+      "size_kb": 1
+    },
+    {
+      "country": "pe",
+      "url": "https://gamblingshield.github.io/cinevo/epg/pe.xml",
+      "programmes": 449,
+      "size_kb": 174
+    },
+    {
+      "country": "pk",
+      "url": "https://gamblingshield.github.io/cinevo/epg/pk.xml",
+      "programmes": 91,
+      "size_kb": 43
+    },
+    {
+      "country": "pl",
+      "url": "https://gamblingshield.github.io/cinevo/epg/pl.xml",
+      "programmes": 2348,
+      "size_kb": 1060
+    },
+    {
+      "country": "pr",
+      "url": "https://gamblingshield.github.io/cinevo/epg/pr.xml",
+      "programmes": 40,
+      "size_kb": 19
+    },
+    {
+      "country": "pt",
+      "url": "https://gamblingshield.github.io/cinevo/epg/pt.xml",
+      "programmes": 521,
+      "size_kb": 434
+    },
+    {
+      "country": "py",
+      "url": "https://gamblingshield.github.io/cinevo/epg/py.xml",
+      "programmes": 128,
+      "size_kb": 21
+    },
+    {
+      "country": "qa",
+      "url": "https://gamblingshield.github.io/cinevo/epg/qa.xml",
+      "programmes": 129,
+      "size_kb": 40
+    },
+    {
+      "country": "ro",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ro.xml",
+      "programmes": 2528,
+      "size_kb": 1195
+    },
+    {
+      "country": "rs",
+      "url": "https://gamblingshield.github.io/cinevo/epg/rs.xml",
+      "programmes": 156,
+      "size_kb": 68
+    },
+    {
+      "country": "ru",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ru.xml",
+      "programmes": 1921,
+      "size_kb": 1349
+    },
+    {
+      "country": "sa",
+      "url": "https://gamblingshield.github.io/cinevo/epg/sa.xml",
+      "programmes": 489,
+      "size_kb": 204
+    },
+    {
+      "country": "se",
+      "url": "https://gamblingshield.github.io/cinevo/epg/se.xml",
+      "programmes": 699,
+      "size_kb": 534
+    },
+    {
+      "country": "sg",
+      "url": "https://gamblingshield.github.io/cinevo/epg/sg.xml",
+      "programmes": 321,
+      "size_kb": 144
+    },
+    {
+      "country": "si",
+      "url": "https://gamblingshield.github.io/cinevo/epg/si.xml",
+      "programmes": 152,
+      "size_kb": 60
+    },
+    {
+      "country": "sk",
+      "url": "https://gamblingshield.github.io/cinevo/epg/sk.xml",
+      "programmes": 934,
+      "size_kb": 293
+    },
+    {
+      "country": "sm",
+      "url": "https://gamblingshield.github.io/cinevo/epg/sm.xml",
+      "programmes": 33,
+      "size_kb": 15
+    },
+    {
+      "country": "sn",
+      "url": "https://gamblingshield.github.io/cinevo/epg/sn.xml",
+      "programmes": 19,
+      "size_kb": 7
+    },
+    {
+      "country": "sv",
+      "url": "https://gamblingshield.github.io/cinevo/epg/sv.xml",
+      "programmes": 130,
+      "size_kb": 56
+    },
+    {
+      "country": "sy",
+      "url": "https://gamblingshield.github.io/cinevo/epg/sy.xml",
+      "programmes": 7,
+      "size_kb": 2
+    },
+    {
+      "country": "th",
+      "url": "https://gamblingshield.github.io/cinevo/epg/th.xml",
+      "programmes": 24,
+      "size_kb": 13
+    },
+    {
+      "country": "tn",
+      "url": "https://gamblingshield.github.io/cinevo/epg/tn.xml",
+      "programmes": 5,
+      "size_kb": 3
+    },
+    {
+      "country": "tr",
+      "url": "https://gamblingshield.github.io/cinevo/epg/tr.xml",
+      "programmes": 622,
+      "size_kb": 416
+    },
+    {
+      "country": "tw",
+      "url": "https://gamblingshield.github.io/cinevo/epg/tw.xml",
+      "programmes": 46,
+      "size_kb": 10
+    },
+    {
+      "country": "ua",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ua.xml",
+      "programmes": 568,
+      "size_kb": 184
+    },
+    {
+      "country": "ug",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ug.xml",
+      "programmes": 20,
+      "size_kb": 7
+    },
+    {
+      "country": "us",
+      "url": "https://gamblingshield.github.io/cinevo/epg/us.xml",
+      "programmes": 3971,
+      "size_kb": 2096
+    },
+    {
+      "country": "uy",
+      "url": "https://gamblingshield.github.io/cinevo/epg/uy.xml",
+      "programmes": 44,
+      "size_kb": 11
+    },
+    {
+      "country": "va",
+      "url": "https://gamblingshield.github.io/cinevo/epg/va.xml",
+      "programmes": 5,
+      "size_kb": 2
+    },
+    {
+      "country": "ve",
+      "url": "https://gamblingshield.github.io/cinevo/epg/ve.xml",
+      "programmes": 417,
+      "size_kb": 219
+    },
+    {
+      "country": "vn",
+      "url": "https://gamblingshield.github.io/cinevo/epg/vn.xml",
+      "programmes": 486,
+      "size_kb": 109
+    },
+    {
+      "country": "xk",
+      "url": "https://gamblingshield.github.io/cinevo/epg/xk.xml",
+      "programmes": 111,
+      "size_kb": 28
+    },
+    {
+      "country": "za",
+      "url": "https://gamblingshield.github.io/cinevo/epg/za.xml",
+      "programmes": 228,
+      "size_kb": 110
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261230">
+<channel id="Latele.py"><display-name>Canal La Tele (Paraguay)</display-name><icon src="https://i.imgur.com/Qcf6Qev.png"/></channel>
+<channel id="NPY.py"><display-name>Canal Noticias PY (Paraguay)</display-name><icon src="https://i.imgur.com/pUEkaiW.png"/></channel>
+<channel id="ParaguayTV.py"><display-name>Canal Paraguay TV</display-name><icon src="https://i.imgur.com/fkK7i8g.png"/></channel>
+<channel id="Paravision.py"><display-name>Canal Paravisión</display-name><icon src="https://i.imgur.com/yd9Dw2G.png"/></channel>
+<channel id="SURTVItapua.py"><display-name>Canal Sur TV Itapúa (Paraguay)</display-name><icon src="https://i.imgur.com/ltJQvZd.png"/></channel>
+<channel id="Unicanal.py"><display-name>Canal Unicanal</display-name><icon src="https://i.imgur.com/cgTD2TW.png"/></channel>
+<channel id="UnionTV.py"><display-name>Union TV</display-name><icon src="https://i.imgur.com/No9YzNC.png"/></channel>
+<programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="Latele.py"><title lang="es">Telenoche</title></programme>
+<programme start="20261230053000 +0000" stop="20261230063000 +0000" channel="Latele.py"><title lang="es">Al estilo pelusa</title></programme>
+<programme start="20261230063000 +0000" stop="20261230065700 +0000" channel="Latele.py"><title lang="es">Voces del paraguay</title></programme>
+<programme start="20261230065700 +0000" stop="20261230070000 +0000" channel="Latele.py"><title lang="es">Gotas de paz</title></programme>
+<programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="Latele.py"><title lang="es">Voces del paraguay</title></programme>
+<programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="Latele.py"><title lang="es">Heidi</title></programme>
+<programme start="20261230083000 +0000" stop="20261230100000 +0000" channel="Latele.py"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="Latele.py"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="Latele.py"><title lang="es">El manantial</title></programme>
+<programme start="20261230120000 +0000" stop="20261230131500 +0000" channel="Latele.py"><title lang="es">Karu Porã</title></programme>
+<programme start="20261230131500 +0000" stop="20261230141500 +0000" channel="Latele.py"><title lang="es">Cabo</title></programme>
+<programme start="20261230141500 +0000" stop="20261230153000 +0000" channel="Latele.py"><title lang="es">Kuma, la otra esposa</title></programme>
+<programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="Latele.py"><title lang="es">Teledía Noticias</title></programme>
+<programme start="20261230163000 +0000" stop="20261230173000 +0000" channel="Latele.py"><title lang="es">Lo que la Vida me Robó</title><desc lang="es">La historia de Montserrat Mendoza y como le es arrebatado el hombre que ama con un engaño por parte de su propia familia.</desc><image>https://imagenes.gatotv.com/categorias/telenovelas/miniatura/lo_que_la_vida_me_robo.jpg</image></programme>
+<programme start="20261230173000 +0000" stop="20261230183000 +0000" channel="Latele.py"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261230183000 +0000" stop="20261230193000 +0000" channel="Latele.py"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261230193000 +0000" stop="20261230210000 +0000" channel="Latele.py"><title lang="es">Al estilo pelusa</title></programme>
+<programme start="20261230210000 +0000" stop="20261230214500 +0000" channel="Latele.py"><title lang="es">Querer sin límites</title></programme>
+<programme start="20261230214500 +0000" stop="20261230223000 +0000" channel="Latele.py"><title lang="es">La guerrera</title></programme>
+<programme start="20261230223000 +0000" stop="20261231000000 +0000" channel="Latele.py"><title lang="es">Telenoche Noticias</title></programme>
+<programme start="20261230020000 +0000" stop="20261230070000 +0000" channel="NPY.py"><title lang="es">Fin de transmisión</title></programme>
+<programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="NPY.py"><title lang="es">Desde el interior</title></programme>
+<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="NPY.py"><title lang="es">Misa Diaria</title></programme>
+<programme start="20261230090000 +0000" stop="20261230113000 +0000" channel="NPY.py"><title lang="es">Buenos días Paraguay</title></programme>
+<programme start="20261230113000 +0000" stop="20261230140000 +0000" channel="NPY.py"><title lang="es">Turno mañana</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="NPY.py"><title lang="es">Urbana Sport</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="NPY.py"><title lang="es">NPY ahora</title></programme>
+<programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="NPY.py"><title lang="es">En Voz Alta</title></programme>
+<programme start="20261230170000 +0000" stop="20261230200000 +0000" channel="NPY.py"><title lang="es">Turno tarde</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="NPY.py"><title lang="es">Código Peligro</title></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="NPY.py"><title lang="es">El extra de fútbol a lo grande</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="NPY.py"><title lang="es">Sin Vueltas</title></programme>
+<programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="NPY.py"><title lang="es">La Jornada</title></programme>
+<programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="NPY.py"><title lang="es">Paraguay productivo</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="NPY.py"><title lang="es">Telediario</title></programme>
+<programme start="20261231020000 +0000" stop="20261231070000 +0000" channel="NPY.py"><title lang="es">Fin de transmisión</title></programme>
+<programme start="20261230040000 +0000" stop="20261230070000 +0000" channel="ParaguayTV.py"><title lang="es">La mañana nacional</title></programme>
+<programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="ParaguayTV.py"><title lang="es">Maitei che retAMe</title></programme>
+<programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="ParaguayTV.py"><title lang="es">Nuestra música</title></programme>
+<programme start="20261230080000 +0000" stop="20261230100000 +0000" channel="ParaguayTV.py"><title lang="es">Duplex nacional</title></programme>
+<programme start="20261230100000 +0000" stop="20261230130000 +0000" channel="ParaguayTV.py"><title lang="es">La mañana nacional</title></programme>
+<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="ParaguayTV.py"><title lang="es">Marandu Ko&apos;e</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="ParaguayTV.py"><title lang="es">Ovación Deportiva</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="ParaguayTV.py"><title lang="es">Paraguay 920</title></programme>
+<programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="ParaguayTV.py"><title lang="es">Curiosidades</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="ParaguayTV.py"><title lang="es">Poder aeroespacial</title></programme>
+<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="ParaguayTV.py"><title lang="es">El payaso Plim Plim un héroe del corazón</title></programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="ParaguayTV.py"><title lang="es">Hablemos de ciencia</title></programme>
+<programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="ParaguayTV.py"><title lang="es">Paraguay deportivo</title></programme>
+<programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="ParaguayTV.py"><title lang="es">Paraguay deportivo</title></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="ParaguayTV.py"><title lang="es">Paraguay noticias - Edición central</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="ParaguayTV.py"><title lang="es">Curiosidades</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ParaguayTV.py"><title lang="es">Plenamente</title></programme>
+<programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="ParaguayTV.py"><title lang="es">Espacio PY</title></programme>
+<programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="ParaguayTV.py"><title lang="es">Discovery en Guaraní</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="ParaguayTV.py"><title lang="es">Paraguay noticias - Edición central</title></programme>
+<programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="ParaguayTV.py"><title lang="es">Duplex nacional</title></programme>
+<programme start="20261231040000 +0000" stop="20261231070000 +0000" channel="ParaguayTV.py"><title lang="es">La mañana nacional</title></programme>
+<programme start="20261230020000 +0000" stop="20261230080000 +0000" channel="Paravision.py"><title lang="es">Fin de transmisión</title></programme>
+<programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="Paravision.py"><title lang="es">Dientes de lata</title></programme>
+<programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="Paravision.py"><title lang="es">Los Caballeros del Zodiaco</title></programme>
+<programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="Paravision.py"><title lang="es">Plaza Sesamo</title></programme>
+<programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="Paravision.py"><title lang="es">Medabots</title></programme>
+<programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="Paravision.py"><title lang="es">Ultimate Spider-Man</title></programme>
+<programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="Paravision.py"><title lang="es">Combate</title></programme>
+<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="Paravision.py"><title lang="es">Hudson &amp; Rex</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="Paravision.py"><title lang="es">Alerta Cobra</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="Paravision.py"><title lang="es">Escape Perfecto</title></programme>
+<programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="Paravision.py"><title lang="es">Lois y Clark las Nuevas Aventuras de Superman</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Paravision.py"><title lang="es">Wonder Woman</title></programme>
+<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="Paravision.py"><title lang="es">Los Picapiedra</title><desc lang="es">Pedro y Vilma Picapiedra y sus amigos Pablo y Betty Mármol son dos fabulosas familias que sobreviven a la era de la prehistoria en la ciudad de Piedradura.</desc><image>https://imagenes.gatotv.com/categorias/caricaturas/miniatura/los_picapiedra.jpg</image></programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="Paravision.py"><title lang="es">Los Angeles de Charlie</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="Paravision.py"><title lang="es">El hombre nuclear</title></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="Paravision.py"><title lang="es">Starsky &amp; Hutch</title></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="Paravision.py"><title lang="es">Kung fu</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="Paravision.py"><title lang="es">Paravision Noticias</title></programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="Paravision.py"><title lang="es">Hombre al agua</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="Paravision.py"><title lang="es">Fear Factor</title></programme>
+<programme start="20261231020000 +0000" stop="20261231080000 +0000" channel="Paravision.py"><title lang="es">Fin de transmisión</title></programme>
+<programme start="20261230020000 +0000" stop="20261230080000 +0000" channel="SURTVItapua.py"><title lang="es">Fin de transmisión</title></programme>
+<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="SURTVItapua.py"><title lang="es">A corazón abierto</title></programme>
+<programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="SURTVItapua.py"><title lang="es">Ojitos hechiceros</title></programme>
+<programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="SURTVItapua.py"><title lang="es">Pobre Pablo</title></programme>
+<programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="SURTVItapua.py"><title lang="es">La fuerza del sur</title></programme>
+<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="SURTVItapua.py"><title lang="es">A corazón abierto</title></programme>
+<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="SURTVItapua.py"><title lang="es">Ojitos hechiceros</title></programme>
+<programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="SURTVItapua.py"><title lang="es">Al fondo hay sitio</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="SURTVItapua.py"><title lang="es">Correo de inocentes</title></programme>
+<programme start="20261230180000 +0000" stop="20261230200000 +0000" channel="SURTVItapua.py"><title lang="es">Combate</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="SURTVItapua.py"><title lang="es">Noticiero del sur</title></programme>
+<programme start="20261230210000 +0000" stop="20261230230000 +0000" channel="SURTVItapua.py"><title lang="es">Sobrevivientes</title></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="SURTVItapua.py"><title lang="es">Criminología naval</title></programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="SURTVItapua.py"><title lang="es">Jag Justicia Militar</title></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="SURTVItapua.py"><title lang="es">En la piel de Alicia</title></programme>
+<programme start="20261231020000 +0000" stop="20261231080000 +0000" channel="SURTVItapua.py"><title lang="es">Fin de transmisión</title></programme>
+<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="Unicanal.py"><title lang="es">Deportes Unicanal</title></programme>
+<programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="Unicanal.py"><title lang="es">Enlaces</title></programme>
+<programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="Unicanal.py"><title lang="es">Visión futuro</title></programme>
+<programme start="20261230070000 +0000" stop="20261230100000 +0000" channel="Unicanal.py"><title lang="es">Amanece Paraguay</title></programme>
+<programme start="20261230100000 +0000" stop="20261230123000 +0000" channel="Unicanal.py"><title lang="es">Modo mañana</title></programme>
+<programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="Unicanal.py"><title lang="es">Noticiero Internacional</title></programme>
+<programme start="20261230130000 +0000" stop="20261230131500 +0000" channel="Unicanal.py"><title lang="es">Unitech</title></programme>
+<programme start="20261230131500 +0000" stop="20261230133000 +0000" channel="Unicanal.py"><title lang="es">De La Claqueta</title></programme>
+<programme start="20261230133000 +0000" stop="20261230150000 +0000" channel="Unicanal.py"><title lang="es">El Noticiero</title></programme>
+<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="Unicanal.py"><title lang="es">Doble Check</title></programme>
+<programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="Unicanal.py"><title lang="es">Noticiero Internacional</title></programme>
+<programme start="20261230163000 +0000" stop="20261230164500 +0000" channel="Unicanal.py"><title lang="es">Compacto económico</title></programme>
+<programme start="20261230164500 +0000" stop="20261230170000 +0000" channel="Unicanal.py"><title lang="es">Unitech</title></programme>
+<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Unicanal.py"><title lang="es">Vero Vega presenta</title></programme>
+<programme start="20261230180000 +0000" stop="20261230193000 +0000" channel="Unicanal.py"><title lang="es">Calle y data</title></programme>
+<programme start="20261230193000 +0000" stop="20261230194500 +0000" channel="Unicanal.py"><title lang="es">Unitech</title></programme>
+<programme start="20261230194500 +0000" stop="20261230200000 +0000" channel="Unicanal.py"><title lang="es">De La Claqueta</title></programme>
+<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="Unicanal.py"><title lang="es">Deportes Unicanal</title></programme>
+<programme start="20261230210000 +0000" stop="20261230223000 +0000" channel="Unicanal.py"><title lang="es">Noticiero Central</title></programme>
+<programme start="20261230223000 +0000" stop="20261230224500 +0000" channel="Unicanal.py"><title lang="es">15 más</title></programme>
+<programme start="20261230224500 +0000" stop="20261231000000 +0000" channel="Unicanal.py"><title lang="es">El péndulo</title></programme>
+<programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="Unicanal.py"><title lang="es">El repasador</title></programme>
+<programme start="20261231020000 +0000" stop="20261231033000 +0000" channel="Unicanal.py"><title lang="es">Noticiero Central</title></programme>
+<programme start="20261231033000 +0000" stop="20261231050000 +0000" channel="Unicanal.py"><title lang="es">El péndulo</title></programme>
+<programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/9/15226975.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/5/7/9/15226975.jpg</image></programme>
+<programme start="20261230040000 +0000" stop="20261230080000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/9/15226971.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/1/7/9/15226971.jpg</image></programme>
+<programme start="20261230080000 +0000" stop="20261230110000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/9/15226969.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/9/6/9/15226969.jpg</image></programme>
+<programme start="20261230110000 +0000" stop="20261230140000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/9/15226971.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/1/7/9/15226971.jpg</image></programme>
+<programme start="20261230140000 +0000" stop="20261230170000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/9/15226975.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/5/7/9/15226975.jpg</image></programme>
+<programme start="20261230170000 +0000" stop="20261230200000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/9/15226970.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/0/7/9/15226970.jpg</image></programme>
+<programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/9/15226969.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/9/6/9/15226969.jpg</image></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/9/15226970.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/0/7/9/15226970.jpg</image></programme>
+<programme start="20261230230000 +0000" stop="20261231020000 +0000" channel="UnionTV.py"><title lang="fr">La chaine des amoureux du sexe et de l&apos;érotisme</title><category lang="fr">Magazine pour adultes</category><icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/9/15226975.jpg"/><image>http://static-cdn.tv.sfr.net/data/img/pl/5/7/9/15226975.jpg</image></programme>
+</tv>

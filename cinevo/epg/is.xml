@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261229">
+<channel id="RUV.is"><display-name>RÚV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/R%C3%9AV_ohf_2019_logo.svg/960px-R%C3%9AV_ohf_2019_logo.svg.png"/></channel>
+<channel id="RUV2.is"><display-name>RÚV Íþróttir</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/R%C3%9AV_2_2019_logo.svg/960px-R%C3%9AV_2_2019_logo.svg.png"/></channel>
+<programme start="20261229002000 +0000" stop="20261229005000 +0000" channel="RUV.is"/>
+</tv>

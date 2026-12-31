@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261230">
+<channel id="TVMax.pa"><display-name>Canal 9 de Panamá (TVMax)</display-name><icon src="https://i.imgur.com/XcrkfGh.png"/></channel>
+<programme start="20261230040000 +0000" stop="20261230080000 +0000" channel="TVMax.pa"><title lang="es">TV Max</title></programme>
+<programme start="20261230080000 +0000" stop="20261230120000 +0000" channel="TVMax.pa"><title lang="es">TV Max</title></programme>
+<programme start="20261230120000 +0000" stop="20261230160000 +0000" channel="TVMax.pa"><title lang="es">TV Max</title></programme>
+<programme start="20261230160000 +0000" stop="20261230200000 +0000" channel="TVMax.pa"><title lang="es">TV Max</title></programme>
+<programme start="20261230200000 +0000" stop="20261231000000 +0000" channel="TVMax.pa"><title lang="es">TV Max</title></programme>
+<programme start="20261231000000 +0000" stop="20261231040000 +0000" channel="TVMax.pa"><title lang="es">TV Max</title></programme>
+<programme start="20261231040000 +0000" stop="20261231080000 +0000" channel="TVMax.pa"><title lang="es">TV Max</title></programme>
+</tv>

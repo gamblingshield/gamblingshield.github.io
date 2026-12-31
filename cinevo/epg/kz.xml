@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261230">
+<channel id="JibekJoly.kz"><display-name>Jibek Joly</display-name><icon src="https://i.imgur.com/SqyXtgK.png"/></channel>
+<channel id="KTK.kz"><display-name>КТК</display-name><icon src="https://i.imgur.com/BurrNTo.png"/></channel>
+<channel id="MuzzOne.kz"><display-name>MuzZone</display-name><icon src="https://i.imgur.com/nHVABXh.png"/></channel>
+<channel id="Novoetelevidenie.kz"><display-name>Новое Телевидение</display-name><icon src="https://i.imgur.com/mmKWrWs.png"/></channel>
+<channel id="Qazaqstan.kz"><display-name>Qazaqstan</display-name><icon src="https://i.imgur.com/oI8g396.png"/></channel>
+<channel id="TDK42.kz"><display-name>ТДК 42</display-name><icon src="https://i.imgur.com/iVhdcS7.png"/></channel>
+<channel id="Ulytau.kz"><display-name>Ulytau</display-name><icon src="https://i.imgur.com/jTL6TvC.png"/></channel>
+<programme start="20261230020000 +0000" stop="20261230070000 +0000" channel="MuzzOne.kz"><title lang="ru">HIT SÄLEM</title><desc lang="ru">Музыка</desc></programme>
+<programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="MuzzOne.kz"><title lang="ru">ПЕРСОНА: Аделина Салимбаева</title><desc lang="ru">Телепроект</desc></programme>
+<programme start="20261230073000 +0000" stop="20261230093000 +0000" channel="MuzzOne.kz"><title lang="ru">HIT SÄLEM</title><desc lang="ru">Музыка</desc></programme>
+<programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="MuzzOne.kz"><title lang="ru">ПЕРСОНА: Елдар Етекбаев</title><desc lang="ru">Телепроект</desc></programme>
+<programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="MuzzOne.kz"><title lang="ru">HIT SÄLEM</title><desc lang="ru">Музыка</desc></programme>
+<programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="MuzzOne.kz"><title lang="ru">ПЕРСОНА: Анастасия Погодаева</title><desc lang="ru">Телепроект</desc></programme>
+<programme start="20261230113000 +0000" stop="20261230140000 +0000" channel="MuzzOne.kz"><title lang="ru">HIT SÄLEM</title><desc lang="ru">Музыка</desc></programme>
+<programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="MuzzOne.kz"><title lang="ru">ПЕРСОНА: Айгуль Джурабекова</title><desc lang="ru">Телепроект</desc></programme>
+<programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="MuzzOne.kz"><title lang="ru">HIT SÄLEM</title><desc lang="ru">Музыка</desc></programme>
+<programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="MuzzOne.kz"><title lang="ru">K-POP</title><desc lang="ru">Музыкальная программа</desc></programme>
+<programme start="20261230153000 +0000" stop="20261230153500 +0000" channel="MuzzOne.kz"><title lang="ru">КОД РАЗУМА с Vera Star</title><desc lang="ru">Телепроект</desc></programme>
+<programme start="20261230153500 +0000" stop="20261230190000 +0000" channel="MuzzOne.kz"><title lang="ru">HIT SÄLEM</title><desc lang="ru">Музыка</desc></programme>
+<programme start="20261230190000 +0000" stop="20261231020000 +0000" channel="MuzzOne.kz"><title lang="ru">ТҮНГІ ТЫНЫС</title><desc lang="ru">Музыка</desc></programme>
+<programme start="20261230030000 +0000" stop="20261230030500 +0000" channel="Ulytau.kz"><title lang="ru">Таңғы жаттығу</title></programme>
+<programme start="20261230030500 +0000" stop="20261230033500 +0000" channel="Ulytau.kz"><title lang="ru">Ертең</title></programme>
+<programme start="20261230033500 +0000" stop="20261230040000 +0000" channel="Ulytau.kz"><title lang="ru">Деректі фильм</title><desc lang="ru">Қазіргі Қазақстан өмірі туралы аз белгілі деректерді ашыңыз</desc></programme>
+<programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="Ulytau.kz"><title lang="ru">Ulytau ақпарат</title></programme>
+<programme start="20261230043000 +0000" stop="20261230045500 +0000" channel="Ulytau.kz"><title lang="ru">После огня</title></programme>
+<programme start="20261230045500 +0000" stop="20261230053000 +0000" channel="Ulytau.kz"><title lang="ru">т/с Арпалыс</title></programme>
+<programme start="20261230053000 +0000" stop="20261230054500 +0000" channel="Ulytau.kz"><title lang="ru">Телебалапан</title></programme>
+<programme start="20261230054500 +0000" stop="20261230062000 +0000" channel="Ulytau.kz"><title lang="ru">т/с Жұмбақ Қыз</title><desc lang="ru">Гүлнар Жәнібекованың жолы болды: ол ақылды әрі сұлу. Университетті бітіргеннен кейін микробиолог мансабын армандайды. Бірақ жұмыс берушілер оған тым әдемі деп мән бермейді</desc></programme>
+<programme start="20261230062000 +0000" stop="20261230075000 +0000" channel="Ulytau.kz"><title lang="ru">х/ф Амангелді</title><desc lang="ru">Фильм Амангелді батыр мен сарбаздарының ерліктері жайлы баяндалады</desc></programme>
+<programme start="20261230075000 +0000" stop="20261230094000 +0000" channel="Ulytau.kz"><title lang="ru">т/с Жабайы адам</title></programme>
+<programme start="20261230094000 +0000" stop="20261230100000 +0000" channel="Ulytau.kz"><title lang="ru">Спорт әлемі</title><desc lang="ru">Тележобасы отандық спорт әлемінде болып жатқан маңызды жаңалықтарды жеткізеді. Үздік спортшылармен эксклюзивті сұхбаттар жүргізеді. Спорт сарапшыларының пікірлері беріледі. Сонымен қатар спортпен кім қалай айналысып жүр?</desc></programme>
+<programme start="20261230100000 +0000" stop="20261230101500 +0000" channel="Ulytau.kz"><title lang="ru">Ulytau ақпарат</title></programme>
+<programme start="20261230101500 +0000" stop="20261230102500 +0000" channel="Ulytau.kz"><title lang="ru">х/ф Қысқаметражды фильм</title></programme>
+<programme start="20261230102500 +0000" stop="20261230110000 +0000" channel="Ulytau.kz"><title lang="ru">т/с Арпалыс</title></programme>
+<programme start="20261230110000 +0000" stop="20261230111500 +0000" channel="Ulytau.kz"><title lang="ru">Еске алу</title></programme>
+<programme start="20261230111500 +0000" stop="20261230130000 +0000" channel="Ulytau.kz"><title lang="ru">х/ф Фильм</title></programme>
+<programme start="20261230130000 +0000" stop="20261230131500 +0000" channel="Ulytau.kz"><title lang="ru">Ulytau ақпарат</title></programme>
+<programme start="20261230131500 +0000" stop="20261230133500 +0000" channel="Ulytau.kz"><title lang="ru">Жырақта</title></programme>
+<programme start="20261230133500 +0000" stop="20261230135000 +0000" channel="Ulytau.kz"><title lang="ru">Еске алу</title></programme>
+<programme start="20261230135000 +0000" stop="20261230142000 +0000" channel="Ulytau.kz"><title lang="ru">т/с Жұмбақ Қыз</title><desc lang="ru">Гүлнар Жәнібекованың жолы болды: ол ақылды әрі сұлу. Университетті бітіргеннен кейін микробиолог мансабын армандайды. Бірақ жұмыс берушілер оған тым әдемі деп мән бермейді</desc></programme>
+<programme start="20261230142000 +0000" stop="20261230144500 +0000" channel="Ulytau.kz"><title lang="ru">х/ф Қысқаметражды фильм</title></programme>
+<programme start="20261230144500 +0000" stop="20261230150000 +0000" channel="Ulytau.kz"><title lang="ru">Телебалапан</title></programme>
+<programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="Ulytau.kz"><title lang="ru">Деректі фильм</title><desc lang="ru">Қазіргі Қазақстан өмірі туралы аз белгілі деректерді ашыңыз</desc></programme>
+<programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="Ulytau.kz"><title lang="ru">Ulytau ақпарат</title></programme>
+<programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="Ulytau.kz"><title lang="ru">Салтанат</title><desc lang="ru">ҚР мемлекеттік «Салтанат» би ансамблінің 60 жылдық мерейтойына арналған концерт</desc></programme>
+<programme start="20261230163000 +0000" stop="20261230183000 +0000" channel="Ulytau.kz"><title lang="ru">х/ф Тақиялы періште</title><desc lang="ru">«Тақиялы періште» деп фильмнің басты кейіпкері – география пәнінің мұғалімі Тайлақты еркелетіп атайды. Тайлақ – алпамса денелі, періште мінезді, кең пейілді жан. Ол өз анасынан артық шеше жер бетінде жоқ деп санайды</desc></programme>
+<programme start="20261230183000 +0000" stop="20261231030000 +0000" channel="Ulytau.kz"><title lang="ru">Ulytau ақпарат</title></programme>
+</tv>
